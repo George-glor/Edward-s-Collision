@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home &ndash; Edward's Collision Center | Hawthorne, CA</title>
+<meta name="description" content="Edward's Collision Center in Hawthorne CA offers expert collision repair, auto body work, paint matching, and free estimates. Serving Inglewood, Gardena, and the South Bay since 2000.">
+<meta name="keywords" content="collision repair Hawthorne CA, auto body shop, paint matching, frame straightening, free estimate, car accident repair, Inglewood, Gardena">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Home - Edward's Collision Center">
+<meta property="og:description" content="Expert collision repair and auto body work in Hawthorne, CA. Free estimates. Serving the South Bay since 2000.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutoRepair","name":"Edward's Collision Center","address":{"@type":"PostalAddress","streetAddress":"13907 Crenshaw Blvd","addressLocality":"Hawthorne","addressRegion":"CA","postalCode":"90250"},"telephone":"+13108974317","email":"edwardscollision@yahoo.com","openingHours":["Mo-Fr 08:00-18:00","Sa 09:00-15:00"],"priceRange":"$$"}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#111111;--charcoal:#2C2C2C;--dark:#444444;
+  --silver:#9CA3AF;--silver2:#C0C0C0;--silver3:#D4D4D8;
+  --light:#F4F4F5;--lighter:#FAFAFA;--white:#FFFFFF;--accent:#6B7280;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--white);color:var(--charcoal);font-family:"DM Sans",sans-serif;overflow-x:hidden;}
+img{max-width:100%;display:block;}
+::-webkit-scrollbar{width:4px;}::-webkit-scrollbar-track{background:var(--light);}::-webkit-scrollbar-thumb{background:var(--silver3);border-radius:2px;}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:997;background:var(--white);border-bottom:1px solid var(--silver3);height:70px;display:flex;align-items:center;justify-content:space-between;padding:0 5%;}
+.nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0;}
+.logo-svg{width:38px;height:38px;flex-shrink:0;}
+.logo-name{font-family:"Playfair Display",serif;font-size:16px;font-weight:700;color:var(--black);line-height:1.15;}
+.logo-name span{color:var(--accent);}
+.logo-tag{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--silver);font-weight:500;}
+.nav-links{display:flex;gap:2px;list-style:none;}
+.nav-links a{color:var(--dark);text-decoration:none;font-size:13px;font-weight:500;padding:7px 12px;border-radius:6px;transition:all 0.18s;white-space:nowrap;}
+.nav-links a:hover{background:var(--light);color:var(--black);}
+.nav-links a.active{background:var(--black);color:var(--white);}
+.nav-cta{background:var(--black);color:var(--white);padding:9px 20px;font-family:"DM Sans",sans-serif;font-size:13px;font-weight:600;border-radius:8px;text-decoration:none;transition:background 0.18s;display:inline-block;white-space:nowrap;flex-shrink:0;}
+.nav-cta:hover{background:var(--charcoal);}
+.nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none;}
+.nav-toggle span{display:block;width:24px;height:2px;background:var(--black);border-radius:2px;transition:all 0.25s;}
+.nav-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle.open span:nth-child(2){opacity:0;}
+.nav-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+.nav-drawer{display:none;position:fixed;top:70px;left:0;right:0;background:var(--white);border-bottom:1px solid var(--silver3);padding:16px 5% 24px;z-index:996;flex-direction:column;gap:4px;box-shadow:0 8px 24px rgba(0,0,0,0.08);}
+.nav-drawer.open{display:flex;}
+.nav-drawer a{color:var(--dark);text-decoration:none;font-size:15px;font-weight:500;padding:12px 16px;border-radius:8px;transition:all 0.18s;}
+.nav-drawer a:hover{background:var(--light);color:var(--black);}
+.nav-drawer a.active{background:var(--black);color:var(--white);}
+.nav-drawer-cta{background:var(--black);color:var(--white)!important;text-align:center;margin-top:8px;border-radius:8px;}
+
+/* HERO */
+.hero{margin-top:70px;display:grid;grid-template-columns:1fr 1fr;min-height:90vh;}
+.hero-left{padding:60px 5% 60px 7%;display:flex;flex-direction:column;justify-content:center;background:var(--lighter);}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--white);border:1px solid var(--silver3);padding:7px 16px;border-radius:100px;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:28px;box-shadow:0 2px 8px rgba(0,0,0,0.06);width:fit-content;}
+.badge-dot{width:7px;height:7px;background:#22c55e;border-radius:50%;flex-shrink:0;}
+.hero h1{font-family:"Playfair Display",serif;font-size:clamp(44px,5.5vw,82px);line-height:0.97;font-weight:800;color:var(--black);}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero-desc{font-size:16px;line-height:1.75;color:var(--dark);margin-top:22px;max-width:440px;font-weight:300;}
+.hero-actions{margin-top:32px;display:flex;gap:12px;flex-wrap:wrap;}
+.hero-info{display:flex;gap:20px;margin-top:28px;flex-wrap:wrap;}
+.hero-info-item{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--dark);font-weight:500;}
+.hero-info-icon{width:28px;height:28px;background:var(--white);border:1px solid var(--silver3);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0;}
+.hero-right{position:relative;overflow:hidden;background:#111;}
+.hero-right img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center;display:block;}
+.hero-img-badge{position:absolute;bottom:24px;left:24px;background:var(--white);border-radius:12px;padding:14px 18px;box-shadow:0 8px 24px rgba(0,0,0,0.14);}
+.hero-img-badge-t{font-family:"Playfair Display",serif;font-size:17px;font-weight:700;color:var(--black);}
+.hero-img-badge-s{font-size:11px;color:var(--silver);letter-spacing:1px;text-transform:uppercase;margin-top:2px;}
+
+/* RIBBON */
+.ribbon{background:var(--black);padding:13px 0;overflow:hidden;}
+.ribbon-track{display:flex;white-space:nowrap;animation:slide 22s linear infinite;}
+.ribbon-item{font-size:11px;font-weight:600;letter-spacing:2px;padding:0 28px;color:var(--silver3);text-transform:uppercase;}
+@keyframes slide{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+/* BUTTONS */
+.btn-dark{background:var(--black);color:var(--white);padding:13px 28px;font-family:"DM Sans",sans-serif;font-size:13px;font-weight:600;border-radius:8px;text-decoration:none;display:inline-block;transition:background 0.18s,transform 0.15s;}
+.btn-dark:hover{background:var(--charcoal);transform:translateY(-1px);}
+.btn-outline{background:transparent;color:var(--black);padding:12px 28px;font-family:"DM Sans",sans-serif;font-size:13px;font-weight:600;border:1.5px solid var(--black);border-radius:8px;text-decoration:none;display:inline-block;transition:all 0.18s;}
+.btn-outline:hover{background:var(--black);color:var(--white);}
+
+/* SECTIONS */
+.section{padding:80px 7%;}
+.section-alt{background:var(--lighter);}
+.eyebrow{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--silver);font-weight:600;margin-bottom:10px;}
+.sec-title{font-family:"Playfair Display",serif;font-size:clamp(30px,4vw,52px);line-height:1.08;color:var(--black);font-weight:800;}
+.sec-title em{color:var(--accent);font-style:normal;}
+.sec-sub{font-size:16px;color:var(--dark);line-height:1.75;font-weight:300;margin-top:12px;max-width:560px;}
+
+/* SERVICE CARDS */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px;}
+.svc-card{background:var(--white);border:1px solid var(--silver3);border-radius:12px;padding:28px;transition:box-shadow 0.25s,transform 0.25s,border-color 0.25s;}
+.svc-card:hover{box-shadow:0 10px 36px rgba(0,0,0,0.1);transform:translateY(-3px);border-color:var(--silver2);}
+.svc-icon{width:46px;height:46px;background:var(--light);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:21px;margin-bottom:14px;}
+.svc-card h3{font-family:"Playfair Display",serif;font-size:19px;color:var(--black);margin-bottom:8px;font-weight:700;}
+.svc-card p{font-size:13px;line-height:1.68;color:var(--dark);font-weight:300;}
+
+/* GALLERY */
+.gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:44px;}
+.gal-item{border-radius:10px;overflow:hidden;aspect-ratio:4/3;position:relative;}
+.gal-item img{width:100%;height:100%;object-fit:cover;filter:saturate(0.82) brightness(0.9);transition:transform 0.5s,filter 0.35s;}
+.gal-item:hover img{transform:scale(1.06);filter:saturate(1) brightness(1);}
+.gal-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,0.68) 0%,transparent 55%);display:flex;align-items:flex-end;padding:14px;pointer-events:none;}
+.gal-label{font-family:"Playfair Display",serif;font-size:14px;font-weight:700;color:var(--white);}
+.gal-tag{display:block;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--silver3);margin-bottom:2px;font-weight:600;}
+
+/* CTA BAND */
+.cta-band{background:var(--black);padding:72px 7%;display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;}
+.cta-title{font-family:"Playfair Display",serif;font-size:clamp(26px,3.5vw,44px);color:var(--white);font-weight:800;line-height:1.1;}
+.cta-sub{font-size:14px;color:var(--silver);margin-top:7px;font-weight:300;}
+.btn-white{background:var(--white);color:var(--black);padding:13px 28px;font-family:"DM Sans",sans-serif;font-size:13px;font-weight:700;border-radius:8px;text-decoration:none;display:inline-block;transition:opacity 0.18s;}
+.btn-white:hover{opacity:0.9;}
+.btn-woutline{background:transparent;color:var(--white);padding:12px 28px;font-family:"DM Sans",sans-serif;font-size:13px;font-weight:600;border:1.5px solid rgba(255,255,255,0.4);border-radius:8px;text-decoration:none;display:inline-block;transition:border-color 0.18s;}
+.btn-woutline:hover{border-color:var(--white);}
+
+/* FOOTER */
+footer{background:var(--black);border-top:1px solid rgba(255,255,255,0.08);padding:56px 7% 32px;}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:48px;margin-bottom:40px;}
+.footer-brand{font-family:"Playfair Display",serif;font-size:19px;font-weight:700;color:var(--white);}
+.footer-brand span{color:var(--silver2);}
+.footer-desc{font-size:13px;color:var(--silver);margin-top:10px;line-height:1.7;max-width:260px;}
+.footer-h{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--silver);font-weight:600;margin-bottom:16px;}
+.footer-links{list-style:none;}
+.footer-links li{margin-bottom:9px;}
+.footer-links a{color:var(--silver3);text-decoration:none;font-size:14px;transition:color 0.18s;}
+.footer-links a:hover{color:var(--white);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.08);padding-top:22px;display:flex;justify-content:space-between;font-size:12px;color:var(--silver);flex-wrap:wrap;gap:8px;}
+
+/* MOBILE */
+@media(max-width:768px){
+  .nav-links,.nav-cta{display:none;}
+  .nav-toggle{display:flex;}
+  .hero{grid-template-columns:1fr;min-height:auto;}
+  .hero-left{padding:44px 5% 36px;}
+  .hero-right{height:300px;}
+  .svc-grid{grid-template-columns:1fr 1fr;gap:12px;}
+  .gal-grid{grid-template-columns:1fr 1fr;gap:8px;}
+  .section{padding:56px 5%;}
+  .cta-band{padding:56px 5%;}
+  footer{padding:48px 5% 28px;}
+  .footer-grid{grid-template-columns:1fr;gap:28px;}
+}
+@media(max-width:480px){
+  .svc-grid,.gal-grid{grid-template-columns:1fr;}
+  .hero-info{flex-direction:column;gap:10px;}
+  .hero-actions{flex-direction:column;}
+  .hero-actions a{text-align:center;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="index.html">
+    <div class="logo-svg"><svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="22" cy="22" r="22" fill="#1C1C1C"/><path d="M9 28 L12 18 Q15 13 20 12 L24 12 Q29 13 32 18 L35 28" fill="#C0C0C0"/><rect x="7" y="27" width="30" height="7" rx="2" fill="#C0C0C0"/><circle cx="14" cy="35" r="4" fill="#1C1C1C" stroke="#C0C0C0" stroke-width="1.5"/><circle cx="30" cy="35" r="4" fill="#1C1C1C" stroke="#C0C0C0" stroke-width="1.5"/><rect x="17" y="14" width="10" height="8" rx="1" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1"/></svg></div>
+    <div><div class="logo-name"><span>Edward's</span> Collision</div><div class="logo-tag">Center &middot; Est. 2000</div></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a class="nav-cta" href="contact.html">Free Estimate</a>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="nav-drawer" id="nav-drawer">
+  <a href="index.html" class="active">Home</a>
+  <a href="services.html">Services</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="about.html">About</a>
+  <a href="blog.html">Blog</a>
+  <a href="contact.html">Contact</a>
+  <a href="contact.html" class="nav-drawer-cta">Free Estimate</a>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-left">
+    <div class="hero-badge"><span class="badge-dot"></span>Serving South Bay Since 2000</div>
+    <h1>Your Car<br><em>Restored.</em><br>Done Right.</h1>
+    <p class="hero-desc">Expert collision repair, paint matching, and auto body work at 13907 Crenshaw Blvd, Hawthorne. We treat your car like our own.</p>
+    <div class="hero-actions">
+      <a class="btn-dark" href="contact.html">Get Free Estimate</a>
+      <a class="btn-outline" href="services.html">Our Services</a>
+    </div>
+    <div class="hero-info">
+      <div class="hero-info-item"><div class="hero-info-icon">&#128222;</div>(310) 897-4317</div>
+      <div class="hero-info-item"><div class="hero-info-icon">&#128197;</div>Mon&#8211;Fri 8AM&#8211;6PM</div>
+      <div class="hero-info-item"><div class="hero-info-icon">&#128205;</div>Hawthorne, CA</div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="hero-car.jpg" alt="Luxury car collision repair - Edward's Collision Center Hawthorne CA" loading="eager" onerror="this.onerror=null;this.src='shop.jpg';">
+    <div class="hero-img-badge">
+      <div class="hero-img-badge-t">Free Estimates</div>
+      <div class="hero-img-badge-s">No Obligation &middot; All Insurers</div>
+    </div>
+  </div>
+</div>
+
+<!-- RIBBON -->
+<div class="ribbon"><div class="ribbon-track">
+  <span class="ribbon-item">Collision Repair</span>&nbsp;&middot;&nbsp;
+  <span class="ribbon-item">Paint Matching</span>&nbsp;&middot;&nbsp;
+  <span class="ribbon-item">Frame Straightening</span>&nbsp;&middot;&nbsp;
+  <span class="ribbon-item">Dent Removal</span>&nbsp;&middot;&nbsp;
+  <span class="ribbon-item">Insurance Claims</span>&nbsp;&middot;&nbsp;
+  <span class="ribbon-item">ASE Certified</span>&nbsp;&middot;&nbsp;
+  <span class="ribbon-item">All Makes &amp; Models</span>&nbsp;&middot;&nbsp;
+  <span class="ribbon-item">Free Estimates</span>&nbsp;&middot;&nbsp;
+  <span class="ribbon-item">Collision Repair</span>&nbsp;&middot;&nbsp;
+  <span class="ribbon-item">Paint Matching</span>&nbsp;&middot;&nbsp;
+  <span class="ribbon-item">Frame Straightening</span>&nbsp;&middot;&nbsp;
+  <span class="ribbon-item">Dent Removal</span>&nbsp;&middot;&nbsp;
+  <span class="ribbon-item">Insurance Claims</span>&nbsp;&middot;&nbsp;
+  <span class="ribbon-item">ASE Certified</span>&nbsp;&middot;&nbsp;
+  <span class="ribbon-item">All Makes &amp; Models</span>&nbsp;&middot;&nbsp;
+  <span class="ribbon-item">Free Estimates</span>&nbsp;&middot;&nbsp;
+</div></div>
+
+<!-- SERVICES -->
+<div class="section">
+  <div class="eyebrow">What We Do</div>
+  <div class="sec-title">Professional Auto Body <em>Services</em></div>
+  <p class="sec-sub">Certified technicians, quality parts, honest pricing. We handle everything from minor dents to major collisions.</p>
+  <div class="svc-grid">
+    <div class="svc-card"><div class="svc-icon">&#128295;</div><h3>Collision Repair</h3><p>Minor fender benders to major structural damage &#8212; restored to factory spec using OEM parts and certified techniques.</p></div>
+    <div class="svc-card"><div class="svc-icon">&#127912;</div><h3>Paint Matching</h3><p>Computer-matched waterborne paint delivers invisible, factory-perfect repairs on every vehicle we touch.</p></div>
+    <div class="svc-card"><div class="svc-icon">&#9881;&#65039;</div><h3>Frame Straightening</h3><p>Computerized frame measurement and hydraulic straightening restores your vehicle's structural safety.</p></div>
+    <div class="svc-card"><div class="svc-icon">&#10024;</div><h3>Paintless Dent Repair</h3><p>PDR tools massage out dents without painting &#8212; door dings, hail damage. Factory finish preserved.</p></div>
+    <div class="svc-card"><div class="svc-icon">&#128203;</div><h3>Insurance Claims</h3><p>We work directly with all major insurers and handle all paperwork. Stress-free from start to finish.</p></div>
+    <div class="svc-card"><div class="svc-icon">&#128269;</div><h3>Free Estimates</h3><p>Detailed written estimates, completely free. Transparent pricing with no surprises and no hidden fees.</p></div>
+  </div>
+  <div style="text-align:center;margin-top:36px"><a class="btn-dark" href="services.html">View All Services</a></div>
+</div>
+
+<!-- GALLERY -->
+<div class="section section-alt">
+  <div class="eyebrow">Our Work</div>
+  <div class="sec-title">Before &amp; <em>After</em></div>
+  <p class="sec-sub">Real repairs from our shop. Every job completed to the same high standard.</p>
+  <div class="gal-grid">
+    <div class="gal-item"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=80&fit=crop" alt="collision repair Hawthorne CA"><div class="gal-overlay"><div class="gal-label"><span class="gal-tag">Collision</span>Full Restore</div></div></div>
+    <div class="gal-item"><img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=700&q=80&fit=crop" alt="paint matching auto body shop"><div class="gal-overlay"><div class="gal-label"><span class="gal-tag">Paint</span>Color Match</div></div></div>
+    <div class="gal-item"><img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=700&q=80&fit=crop" alt="luxury car repair Hawthorne"><div class="gal-overlay"><div class="gal-label"><span class="gal-tag">Luxury</span>High-End Repair</div></div></div>
+    <div class="gal-item"><img src="https://images.unsplash.com/photo-1621993202323-42975ef7e3a8?w=700&q=80&fit=crop" alt="panel replacement body work"><div class="gal-overlay"><div class="gal-label"><span class="gal-tag">Body Work</span>Panel Replace</div></div></div>
+    <div class="gal-item"><img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=700&q=80&fit=crop" alt="sport car auto body repair"><div class="gal-overlay"><div class="gal-label"><span class="gal-tag">Sport</span>Precision Finish</div></div></div>
+    <div class="gal-item"><img src="https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?w=700&q=80&fit=crop" alt="classic car restoration Hawthorne"><div class="gal-overlay"><div class="gal-label"><span class="gal-tag">Classic</span>Full Restore</div></div></div>
+  </div>
+  <div style="text-align:center;margin-top:36px"><a class="btn-outline" href="gallery.html">View Full Gallery</a></div>
+</div>
+
+<!-- CTA -->
+<div class="cta-band">
+  <div>
+    <div class="cta-title">Ready to Restore<br>Your Vehicle?</div>
+    <div class="cta-sub">Free estimates &#8212; call us or stop by anytime.</div>
+  </div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap;">
+    <a class="btn-white" href="tel:3108974317">(310) 897-4317</a>
+    <a class="btn-woutline" href="contact.html">Get Estimate</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand"><span>Edward's</span> Collision Center</div>
+      <p class="footer-desc">Expert collision repair and auto body work. Serving Inglewood, Hawthorne, Gardena, and the South Bay since 2000.</p>
+      <div style="margin-top:20px"><a class="nav-cta" href="contact.html">Free Estimate</a></div>
+    </div>
+    <div>
+      <div class="footer-h">Pages</div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-h">Contact</div>
+      <ul class="footer-links">
+        <li><a href="tel:3108974317">(310) 897-4317</a></li>
+        <li><a href="mailto:edwardscollision@yahoo.com">edwardscollision@yahoo.com</a></li>
+        <li style="color:var(--silver);font-size:14px;margin-top:4px">13907 Crenshaw Blvd</li>
+        <li style="color:var(--silver);font-size:14px">Hawthorne, CA 90250</li>
+        <li style="color:var(--silver);font-size:14px;margin-top:8px">Mon&#8211;Fri: 8AM&#8211;6PM</li>
+        <li style="color:var(--silver);font-size:14px">Sat: 9AM&#8211;3PM</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>&copy; 2025 Edward's Collision Center. All rights reserved.</div>
+    <div>Hawthorne, CA &middot; (310) 897-4317</div>
+  </div>
+</footer>
+
+<!-- CHAT BOX -->
+<div id="chat-btn" onclick="toggleChat()" title="Chat with us">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" fill="white"/></svg>
+  <div id="chat-notif">1</div>
+</div>
+<div id="chat-box">
+  <div id="chat-header">
+    <div style="display:flex;align-items:center;gap:10px;">
+      <div style="width:36px;height:36px;background:rgba(255,255,255,0.15);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;">&#128295;</div>
+      <div><div style="font-weight:700;font-size:14px;">Edward's Collision</div><div style="font-size:11px;opacity:0.75;display:flex;align-items:center;gap:5px;"><span style="width:7px;height:7px;background:#4ade80;border-radius:50%;display:inline-block;"></span>We're online</div></div>
+    </div>
+    <button onclick="toggleChat()" style="background:none;border:none;color:white;font-size:20px;cursor:pointer;padding:0;line-height:1;">&#10005;</button>
+  </div>
+  <div id="chat-messages">
+    <div class="chat-msg bot"><div class="chat-bubble">Hi! &#128075; Welcome to Edward's Collision Center. How can we help you today?</div></div>
+    <div class="chat-quick-btns">
+      <button class="quick-btn" onclick="quickReply('I need a free estimate')">Get a Free Estimate</button>
+      <button class="quick-btn" onclick="quickReply('What are your hours?')">Business Hours</button>
+      <button class="quick-btn" onclick="quickReply('Do you work with insurance?')">Insurance Info</button>
+    </div>
+  </div>
+  <div id="chat-input-row">
+    <input id="chat-input" type="text" placeholder="Type a message..." onkeydown="if(event.key==='Enter')sendMsg()">
+    <button id="chat-send" onclick="sendMsg()">&#10148;</button>
+  </div>
+</div>
+
+<style>
+#chat-btn{position:fixed;bottom:28px;right:28px;width:58px;height:58px;background:#111;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:9998;box-shadow:0 4px 20px rgba(0,0,0,0.25);transition:transform 0.2s;}
+#chat-btn:hover{transform:scale(1.08);}
+#chat-notif{position:absolute;top:-4px;right:-4px;background:#DC2626;color:#fff;width:20px;height:20px;border-radius:50%;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;border:2px solid #fff;}
+#chat-box{position:fixed;bottom:100px;right:28px;width:340px;background:#fff;border-radius:16px;box-shadow:0 12px 48px rgba(0,0,0,0.18);z-index:9997;display:none;flex-direction:column;overflow:hidden;border:1px solid #e4e4e7;max-height:520px;}
+#chat-box.open{display:flex;}
+#chat-header{background:#111;padding:16px 18px;display:flex;align-items:center;justify-content:space-between;color:#fff;}
+#chat-messages{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;min-height:200px;max-height:300px;}
+.chat-msg{display:flex;flex-direction:column;}
+.chat-msg.bot .chat-bubble{background:#f4f4f5;color:#111;border-radius:14px 14px 14px 4px;padding:11px 14px;font-size:13px;line-height:1.55;max-width:88%;}
+.chat-msg.user{align-items:flex-end;}
+.chat-msg.user .chat-bubble{background:#111;color:#fff;border-radius:14px 14px 4px 14px;padding:11px 14px;font-size:13px;line-height:1.55;max-width:88%;}
+.chat-quick-btns{display:flex;flex-wrap:wrap;gap:7px;margin-top:4px;}
+.quick-btn{background:#fff;border:1.5px solid #d4d4d8;color:#111;padding:7px 12px;font-size:12px;font-weight:600;border-radius:20px;cursor:pointer;transition:all 0.18s;font-family:inherit;}
+.quick-btn:hover{background:#111;color:#fff;border-color:#111;}
+#chat-input-row{display:flex;gap:8px;padding:12px 14px;border-top:1px solid #f4f4f5;background:#fafafa;}
+#chat-input{flex:1;border:1.5px solid #d4d4d8;border-radius:8px;padding:9px 12px;font-size:13px;outline:none;font-family:inherit;transition:border-color 0.18s;}
+#chat-input:focus{border-color:#111;}
+#chat-send{background:#111;color:#fff;border:none;width:38px;height:38px;border-radius:8px;cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+#chat-send:hover{background:#333;}
+@media(max-width:400px){#chat-box{width:calc(100vw - 32px);right:16px;bottom:90px;}#chat-btn{right:16px;bottom:16px;}}
+</style>
+
+<script>
+// Hamburger menu
+document.getElementById("nav-toggle").addEventListener("click",function(){
+  this.classList.toggle("open");
+  document.getElementById("nav-drawer").classList.toggle("open");
+});
+
+// Chat
+var chatOpen=false;
+function toggleChat(){chatOpen=!chatOpen;document.getElementById("chat-box").classList.toggle("open",chatOpen);document.getElementById("chat-notif").style.display=chatOpen?"none":"flex";}
+var botReplies={"i need a free estimate":"Great! Fill out our form at <a href='contact.html' style='color:#111;font-weight:700'>the contact page</a> or call <a href='tel:3108974317' style='color:#111;font-weight:700'>(310) 897-4317</a>. We'll get back to you within 1 business day!","what are your hours?":"We're open <strong>Monday&#8211;Friday 8AM&#8211;6PM</strong> and <strong>Saturday 9AM&#8211;3PM</strong>. Closed Sundays. Visit us at 13907 Crenshaw Blvd, Hawthorne, CA!","do you work with insurance?":"Yes! We work with <strong>all major insurance companies</strong> &#8212; State Farm, Geico, Allstate, Progressive, Farmers, AAA and more. We handle all the paperwork for you."};
+function quickReply(msg){addMsg(msg,"user");var qb=document.querySelector(".chat-quick-btns");if(qb)qb.remove();setTimeout(function(){var k=msg.toLowerCase();addMsg(botReplies[k]||"Thanks for reaching out! Please call <a href='tel:3108974317' style='color:#111;font-weight:700'>(310) 897-4317</a> or email <a href='mailto:edwardscollision@yahoo.com' style='color:#111;font-weight:700'>edwardscollision@yahoo.com</a> for more info.","bot");},600);}
+function sendMsg(){var inp=document.getElementById("chat-input"),msg=inp.value.trim();if(!msg)return;addMsg(msg,"user");inp.value="";var k=msg.toLowerCase(),reply=null;Object.keys(botReplies).forEach(function(r){if(k.includes(r.split(" ")[0]))reply=botReplies[r];});setTimeout(function(){addMsg(reply||"Thanks for your message! For immediate help call <a href='tel:3108974317' style='color:#111;font-weight:700'>(310) 897-4317</a>.","bot");},700);}
+function addMsg(text,who){var msgs=document.getElementById("chat-messages"),div=document.createElement("div"),bubble=document.createElement("div");div.className="chat-msg "+who;bubble.className="chat-bubble";bubble.innerHTML=text;div.appendChild(bubble);msgs.appendChild(div);msgs.scrollTop=msgs.scrollHeight;}
+</script>
+</body>
+</html>
