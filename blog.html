@@ -2,33 +2,36 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Blog &ndash; Edward's Collision Center | Hawthorne, CA</title>
 <meta name="description" content="Auto body and collision repair tips, insurance guidance, and car care advice from Edward's Collision Center in Hawthorne, CA.">
-<meta name="keywords" content="auto body tips, collision repair guide, car insurance claim, paint protection, Hawthorne CA">
-<meta name="robots" content="index, follow">
-<meta property="og:title" content="Blog - Edward's Collision Center">
+<meta name="keywords" content="auto body tips Hawthorne, collision repair guide, car insurance claim, paint protection CA">
+<meta name="robots" content="index,follow">
+<meta name="author" content="Edward's Collision Center">
+<meta property="og:title" content="Blog &ndash; Edward's Collision Center">
 <meta property="og:description" content="Auto body and collision repair tips, insurance guidance, and car care advice from Edward's Collision Center in Hawthorne, CA.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
-<link rel="canonical" href="https://edwardscollisioncenter.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Blog &ndash; Edward's Collision Center">
+<link rel="canonical" href="https://edwardscollisioncenter.com/blog.html">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"AutoRepair","name":"Edward's Collision Center","address":{"@type":"PostalAddress","streetAddress":"13907 Crenshaw Blvd","addressLocality":"Hawthorne","addressRegion":"CA","postalCode":"90250"},"telephone":"+13108974317","email":"edwardscollision@yahoo.com","openingHours":["Mo-Fr 08:00-18:00","Sa 09:00-15:00"],"priceRange":"$$","description":"Auto body and collision repair tips, insurance guidance, and car care advice from Edward's Collision Center in Hawthorne, CA."}
+{"@context":"https://schema.org","@type":"AutoRepair","name":"Edward's Collision Center","url":"https://edwardscollisioncenter.com","address":{"@type":"PostalAddress","streetAddress":"13907 Crenshaw Blvd","addressLocality":"Hawthorne","addressRegion":"CA","postalCode":"90250","addressCountry":"US"},"telephone":"+13108974317","email":"edwardscollision@yahoo.com","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"15:00"}],"priceRange":"$$","areaServed":["Hawthorne","Inglewood","Gardena","Torrance","Compton","Lawndale"]}
 </script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:wght@600;700;800&display=swap");
-:root{
-  --black:#111111;--charcoal:#2C2C2C;--dark:#444444;
-  --silver:#9CA3AF;--silver2:#C0C0C0;--silver3:#D4D4D8;
-  --light:#F4F4F5;--lighter:#FAFAFA;--white:#FFFFFF;--accent:#6B7280;
-}
-*{margin:0;padding:0;box-sizing:border-box;}
-html{scroll-behavior:smooth;}
-body{background:var(--white);color:var(--charcoal);font-family:"DM Sans",sans-serif;overflow-x:hidden;}
-img{max-width:100%;display:block;}
+:root{--black:#111;--charcoal:#2C2C2C;--dark:#444;--silver:#9CA3AF;--silver2:#C0C0C0;--silver3:#D4D4D8;--light:#F4F4F5;--lighter:#FAFAFA;--white:#fff;--accent:#6B7280;--focus:#0066cc;}
+*{margin:0;padding:0;box-sizing:border-box;}html{scroll-behavior:smooth;}
+body{background:var(--white);color:var(--charcoal);font-family:"DM Sans",sans-serif;overflow-x:hidden;line-height:1.6;}
+img{max-width:100%;height:auto;display:block;}a{color:inherit;}
+/* ADA */
+.skip-link{position:absolute;top:-100px;left:0;background:var(--black);color:#fff;padding:12px 20px;font-size:14px;font-weight:600;z-index:10000;text-decoration:none;border-radius:0 0 8px 0;transition:top .2s;}
+.skip-link:focus{top:0;}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+/* SCROLLBAR */
 ::-webkit-scrollbar{width:4px;}::-webkit-scrollbar-track{background:var(--light);}::-webkit-scrollbar-thumb{background:var(--silver3);border-radius:2px;}
-
-/* ── NAV ── */
+/* NAV */
 nav{position:fixed;top:0;left:0;right:0;z-index:997;background:var(--white);border-bottom:1px solid var(--silver3);height:70px;display:flex;align-items:center;justify-content:space-between;padding:0 5%;}
 .nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0;}
 .logo-svg{width:38px;height:38px;flex-shrink:0;}
@@ -36,274 +39,425 @@ nav{position:fixed;top:0;left:0;right:0;z-index:997;background:var(--white);bord
 .logo-name span{color:var(--accent);}
 .logo-tag{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--silver);font-weight:500;}
 .nav-links{display:flex;gap:2px;list-style:none;}
-.nav-links a{color:var(--dark);text-decoration:none;font-size:13px;font-weight:500;padding:7px 12px;border-radius:6px;transition:all 0.18s;white-space:nowrap;}
+.nav-links a{color:var(--dark);text-decoration:none;font-size:13px;font-weight:500;padding:7px 12px;border-radius:6px;transition:all .18s;white-space:nowrap;}
 .nav-links a:hover{background:var(--light);color:var(--black);}
 .nav-links a.active{background:var(--black);color:var(--white);}
-.nav-cta{background:var(--black);color:var(--white);padding:9px 20px;font-family:"DM Sans",sans-serif;font-size:13px;font-weight:600;border-radius:8px;text-decoration:none;transition:background 0.18s;display:inline-block;white-space:nowrap;flex-shrink:0;}
+.nav-cta{background:var(--black);color:var(--white);padding:9px 20px;font-family:"DM Sans",sans-serif;font-size:13px;font-weight:600;border-radius:8px;text-decoration:none;white-space:nowrap;flex-shrink:0;transition:background .18s;}
 .nav-cta:hover{background:var(--charcoal);}
-/* Hamburger */
-.nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none;}
-.nav-toggle span{display:block;width:24px;height:2px;background:var(--black);border-radius:2px;transition:all 0.25s;}
+.nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:6px;background:none;border:none;border-radius:6px;}
+.nav-toggle span{display:block;width:24px;height:2px;background:var(--black);border-radius:2px;transition:all .25s;}
 .nav-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
-.nav-toggle.open span:nth-child(2){opacity:0;}
+.nav-toggle.open span:nth-child(2){opacity:0;transform:scaleX(0);}
 .nav-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
-/* Mobile nav drawer */
-.nav-drawer{display:none;position:fixed;top:70px;left:0;right:0;background:var(--white);border-bottom:1px solid var(--silver3);padding:16px 5% 24px;z-index:996;flex-direction:column;gap:4px;box-shadow:0 8px 24px rgba(0,0,0,0.08);}
+.nav-drawer{display:none;position:fixed;top:70px;left:0;right:0;background:var(--white);border-bottom:1px solid var(--silver3);padding:16px 5% 24px;z-index:996;flex-direction:column;gap:4px;box-shadow:0 8px 24px rgba(0,0,0,.08);}
 .nav-drawer.open{display:flex;}
-.nav-drawer a{color:var(--dark);text-decoration:none;font-size:15px;font-weight:500;padding:12px 16px;border-radius:8px;transition:all 0.18s;}
-.nav-drawer a:hover{background:var(--light);color:var(--black);}
+.nav-drawer a{color:var(--dark);text-decoration:none;font-size:15px;font-weight:500;padding:12px 16px;border-radius:8px;transition:all .18s;}
+.nav-drawer a:hover{background:var(--light);}
 .nav-drawer a.active{background:var(--black);color:var(--white);}
-.nav-drawer-cta{background:var(--black);color:var(--white)!important;text-align:center;margin-top:8px;border-radius:8px;}
-
-/* ── PAGE HERO ── */
-.page-hero{margin-top:70px;background:var(--black);padding:64px 7%;position:relative;overflow:hidden;}
-.page-hero::before{content:"";position:absolute;top:0;right:0;width:50%;height:100%;background:linear-gradient(135deg,transparent,rgba(192,192,192,0.07));}
-.page-hero-lbl{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--silver);font-weight:600;margin-bottom:14px;}
-.page-hero-lbl::before{content:"";width:24px;height:1px;background:var(--silver);}
-.page-hero h1{font-family:"Playfair Display",serif;font-size:clamp(38px,6vw,76px);color:var(--white);font-weight:800;line-height:1.0;}
+.drawer-cta{background:var(--black);color:var(--white)!important;text-align:center;margin-top:8px;border-radius:8px;}
+/* PAGE HERO */
+.page-hero{margin-top:70px;background:var(--black);padding:72px 7%;position:relative;overflow:hidden;}
+.page-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,transparent 50%,rgba(192,192,192,.06));}
+.ph-eye{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--silver2);font-weight:600;margin-bottom:14px;display:flex;align-items:center;gap:10px;}
+.ph-eye::before{content:"";width:24px;height:1px;background:var(--silver2);}
+.page-hero h1{font-family:"Playfair Display",serif;font-size:clamp(36px,6vw,76px);color:var(--white);font-weight:800;line-height:1.0;position:relative;z-index:1;}
 .page-hero h1 em{color:var(--silver2);font-style:normal;}
-
-/* ── SECTIONS ── */
-.section{padding:80px 7%;}
-.section-alt{background:var(--lighter);}
+/* SHOP HERO */
+.shop-hero{margin-top:70px;position:relative;height:420px;overflow:hidden;}
+.shop-hero img{width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block;}
+.shop-hero-ov{position:absolute;inset:0;background:linear-gradient(to right,rgba(0,0,0,.78) 0%,rgba(0,0,0,.35) 65%,rgba(0,0,0,.2) 100%);}
+.shop-hero-cnt{position:absolute;bottom:0;left:0;padding:52px 7%;}
+.shop-hero-cnt .ph-eye{color:rgba(192,192,192,.85);}
+.shop-hero-cnt h1{font-family:"Playfair Display",serif;font-size:clamp(36px,6vw,72px);color:var(--white);font-weight:800;line-height:1;}
+.shop-hero-cnt h1 em{color:var(--silver2);font-style:normal;}
+/* SECTIONS */
+.section{padding:88px 7%;}
+.sec-alt{background:var(--lighter);}
 .eyebrow{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:var(--silver);font-weight:600;margin-bottom:10px;}
-.sec-title{font-family:"Playfair Display",serif;font-size:clamp(30px,4vw,52px);line-height:1.08;color:var(--black);font-weight:800;}
+.sec-title{font-family:"Playfair Display",serif;font-size:clamp(28px,4vw,52px);line-height:1.08;color:var(--black);font-weight:800;}
 .sec-title em{color:var(--accent);font-style:normal;}
-.sec-sub{font-size:16px;color:var(--dark);line-height:1.75;font-weight:300;margin-top:12px;max-width:560px;}
-
-/* ── BUTTONS ── */
-.btn-dark{background:var(--black);color:var(--white);padding:13px 28px;font-family:"DM Sans",sans-serif;font-size:13px;font-weight:600;border-radius:8px;text-decoration:none;display:inline-block;transition:background 0.18s,transform 0.15s;}
+.sec-sub{font-size:16px;color:var(--dark);line-height:1.75;font-weight:300;margin-top:14px;max-width:580px;}
+/* BUTTONS */
+.btn-dark{background:var(--black);color:var(--white);padding:13px 28px;font-family:"DM Sans",sans-serif;font-size:13px;font-weight:600;border-radius:8px;text-decoration:none;display:inline-block;border:2px solid var(--black);transition:background .18s,transform .15s;}
 .btn-dark:hover{background:var(--charcoal);transform:translateY(-1px);}
-.btn-outline{background:transparent;color:var(--black);padding:12px 28px;font-family:"DM Sans",sans-serif;font-size:13px;font-weight:600;border:1.5px solid var(--black);border-radius:8px;text-decoration:none;display:inline-block;transition:all 0.18s;}
+.btn-outline{background:transparent;color:var(--black);padding:11px 28px;font-family:"DM Sans",sans-serif;font-size:13px;font-weight:600;border:2px solid var(--black);border-radius:8px;text-decoration:none;display:inline-block;transition:all .18s;}
 .btn-outline:hover{background:var(--black);color:var(--white);}
-.btn-white{background:var(--white);color:var(--black);padding:13px 28px;font-family:"DM Sans",sans-serif;font-size:13px;font-weight:700;border-radius:8px;text-decoration:none;display:inline-block;transition:opacity 0.18s,transform 0.15s;}
-.btn-white:hover{opacity:0.9;transform:translateY(-1px);}
-.btn-woutline{background:transparent;color:var(--white);padding:12px 28px;font-family:"DM Sans",sans-serif;font-size:13px;font-weight:600;border:1.5px solid rgba(255,255,255,0.4);border-radius:8px;text-decoration:none;display:inline-block;transition:border-color 0.18s;}
-.btn-woutline:hover{border-color:var(--white);}
-
-/* ── CTA BAND ── */
-.cta-band{background:var(--black);padding:72px 7%;display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;}
-.cta-title{font-family:"Playfair Display",serif;font-size:clamp(26px,3.5vw,44px);color:var(--white);font-weight:800;line-height:1.1;}
+.btn-white{background:var(--white);color:var(--black);padding:13px 28px;font-family:"DM Sans",sans-serif;font-size:13px;font-weight:700;border-radius:8px;text-decoration:none;display:inline-block;border:2px solid var(--white);transition:opacity .18s;}
+.btn-white:hover{opacity:.9;}
+.btn-wout{background:transparent;color:var(--white);padding:11px 28px;font-family:"DM Sans",sans-serif;font-size:13px;font-weight:600;border:2px solid rgba(255,255,255,.4);border-radius:8px;text-decoration:none;display:inline-block;transition:border-color .18s;}
+.btn-wout:hover{border-color:var(--white);}
+/* CTA BAND */
+.cta-band{background:var(--black);padding:80px 7%;display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;}
+.cta-title{font-family:"Playfair Display",serif;font-size:clamp(24px,3.5vw,44px);color:var(--white);font-weight:800;line-height:1.1;}
 .cta-sub{font-size:14px;color:var(--silver);margin-top:7px;font-weight:300;}
 .cta-btns{display:flex;gap:12px;flex-wrap:wrap;}
-
-/* ── FOOTER ── */
-footer{background:var(--black);border-top:1px solid rgba(255,255,255,0.08);padding:56px 7% 32px;}
-.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:48px;margin-bottom:40px;}
-.footer-brand{font-family:"Playfair Display",serif;font-size:19px;font-weight:700;color:var(--white);}
-.footer-brand span{color:var(--silver2);}
-.footer-desc{font-size:13px;color:var(--silver);margin-top:10px;line-height:1.7;max-width:260px;}
-.footer-h{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--silver);font-weight:600;margin-bottom:16px;}
-.footer-links{list-style:none;}
-.footer-links li{margin-bottom:9px;}
-.footer-links a{color:var(--silver3);text-decoration:none;font-size:14px;transition:color 0.18s;}
-.footer-links a:hover{color:var(--white);}
-.footer-bottom{border-top:1px solid rgba(255,255,255,0.08);padding-top:22px;display:flex;justify-content:space-between;font-size:12px;color:var(--silver);flex-wrap:wrap;gap:8px;}
-
-/* ── ANIMATIONS ── */
-@keyframes fadeUp{from{opacity:0;transform:translateY(22px);}to{opacity:1;transform:translateY(0);}}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity 0.6s ease,transform 0.6s ease;}
-.reveal.visible{opacity:1;transform:none;}
-.d1{transition-delay:0.1s;}.d2{transition-delay:0.2s;}.d3{transition-delay:0.3s;}
-
-/* ── MOBILE RESPONSIVE ── */
-@media(max-width:768px){
-  .nav-links,.nav-cta{display:none;}
-  .nav-toggle{display:flex;}
-  .section{padding:56px 5%;}
-  .cta-band{padding:56px 5%;}
-  footer{padding:48px 5% 28px;}
-  .footer-grid{grid-template-columns:1fr;gap:28px;}
-  .page-hero{padding:48px 5%;}
-}
-</style>
-<style>
-.feat-article{display:grid;grid-template-columns:1.3fr 1fr;border:1px solid var(--silver3);border-radius:14px;overflow:hidden;margin-top:44px;}
+/* RIBBON */
+.ribbon{background:var(--black);padding:13px 0;overflow:hidden;}
+.ribbon-track{display:flex;white-space:nowrap;animation:ticker 22s linear infinite;}
+.ribbon-item{font-size:11px;font-weight:600;letter-spacing:2px;padding:0 28px;color:var(--silver3);text-transform:uppercase;}
+@keyframes ticker{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+/* SERVICE CARDS */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px;}
+.svc-card{background:var(--white);border:1px solid var(--silver3);border-radius:12px;padding:28px;transition:box-shadow .25s,transform .25s,border-color .25s;}
+.svc-card:hover{box-shadow:0 10px 36px rgba(0,0,0,.1);transform:translateY(-3px);border-color:var(--silver2);}
+.svc-icon{width:46px;height:46px;background:var(--light);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:21px;margin-bottom:14px;}
+.svc-card h3{font-family:"Playfair Display",serif;font-size:19px;color:var(--black);margin-bottom:8px;font-weight:700;}
+.svc-card p{font-size:13px;line-height:1.68;color:var(--dark);font-weight:300;}
+/* GALLERY GRID */
+.gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:44px;}
+.gal-item{border-radius:10px;overflow:hidden;position:relative;aspect-ratio:4/3;}
+.gal-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s,filter .35s;filter:brightness(.92);}
+.gal-item:hover img{transform:scale(1.05);filter:brightness(1);}
+.gal-ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.7) 0%,transparent 55%);display:flex;align-items:flex-end;padding:14px;pointer-events:none;}
+.gal-lbl{font-family:"Playfair Display",serif;font-size:14px;font-weight:700;color:#fff;}
+.gal-tag{display:block;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--silver3);margin-bottom:2px;font-weight:600;}
+/* PROJECT CARDS */
+.project-card{background:var(--white);border:1px solid var(--silver3);border-radius:16px;overflow:hidden;margin-bottom:48px;}
+.project-card:last-child{margin-bottom:0;}
+.proj-head{padding:28px 32px 20px;border-bottom:1px solid var(--silver3);}
+.proj-num{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--silver);font-weight:600;margin-bottom:6px;}
+.proj-title{font-family:"Playfair Display",serif;font-size:clamp(20px,2.5vw,30px);color:var(--black);font-weight:800;}
+.proj-desc{font-size:14px;color:var(--dark);margin-top:6px;line-height:1.65;font-weight:300;}
+.proj-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;}
+.proj-tag{background:var(--light);border:1px solid var(--silver3);padding:5px 12px;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--charcoal);border-radius:20px;}
+.ba-grid{display:grid;gap:2px;}
+.ba-grid.g2{grid-template-columns:1fr 1fr;}
+.ba-grid.g3{grid-template-columns:1fr 1fr 1fr;}
+.ba-item{position:relative;overflow:hidden;aspect-ratio:4/3;cursor:pointer;}
+.ba-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s,filter .35s;filter:brightness(.93);}
+.ba-item:hover img{transform:scale(1.04);filter:brightness(1.02);}
+.ba-lbl{position:absolute;top:12px;left:12px;padding:5px 12px;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;border-radius:20px;}
+.ba-lbl.before{background:rgba(220,38,38,.9);color:#fff;}
+.ba-lbl.during{background:rgba(234,179,8,.95);color:#111;}
+.ba-lbl.after{background:rgba(22,163,74,.9);color:#fff;}
+/* PROCESS */
+.proc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--silver3);border-radius:12px;overflow:hidden;margin-top:44px;}
+.proc-step{background:var(--white);padding:32px 22px;position:relative;}
+.proc-n{font-family:"Playfair Display",serif;font-size:52px;font-weight:800;color:var(--light);position:absolute;top:10px;right:14px;line-height:1;}
+.proc-icon{width:44px;height:44px;background:var(--black);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:19px;margin-bottom:16px;}
+.proc-step h3{font-family:"Playfair Display",serif;font-size:18px;color:var(--black);margin-bottom:7px;font-weight:700;}
+.proc-step p{font-size:13px;color:var(--dark);line-height:1.65;font-weight:300;}
+/* ABOUT */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;margin-top:48px;}
+.story-img{border-radius:14px;overflow:hidden;height:480px;position:relative;}
+.story-img img{width:100%;height:100%;object-fit:cover;}
+.story-tag{position:absolute;bottom:20px;right:0;background:var(--black);color:var(--white);font-family:"Playfair Display",serif;font-size:12px;font-weight:700;letter-spacing:2px;padding:9px 16px;border-radius:6px 0 0 6px;}
+.val-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:24px;}
+.val-chip{background:var(--lighter);border:1px solid var(--silver3);padding:11px 13px;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--charcoal);font-weight:600;display:flex;align-items:center;gap:8px;border-radius:8px;}
+.val-chip::before{content:"";width:6px;height:6px;background:var(--black);border-radius:50%;flex-shrink:0;}
+.cert-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px;}
+.cert-card{background:var(--white);border:1px solid var(--silver3);padding:26px;text-align:center;border-radius:12px;transition:box-shadow .25s,transform .25s;}
+.cert-card:hover{box-shadow:0 10px 36px rgba(0,0,0,.09);transform:translateY(-3px);}
+/* INS BAND */
+.ins-row{background:var(--lighter);border:1px solid var(--silver3);border-radius:14px;padding:44px;display:flex;align-items:center;gap:48px;flex-wrap:wrap;}
+.ins-badges{display:flex;flex-wrap:wrap;gap:9px;}
+.ins-badge{background:var(--white);border:1px solid var(--silver3);padding:8px 14px;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--charcoal);border-radius:7px;}
+/* BLOG */
+.feat-art{display:grid;grid-template-columns:1.3fr 1fr;border:1px solid var(--silver3);border-radius:14px;overflow:hidden;margin-top:44px;}
 .feat-art-img{overflow:hidden;position:relative;min-height:300px;}
-.feat-art-img img{width:100%;height:100%;object-fit:cover;filter:saturate(0.82) brightness(0.9);transition:transform 0.5s;}
-.feat-article:hover .feat-art-img img{transform:scale(1.04);}
-.feat-art-badge{position:absolute;top:14px;left:14px;background:var(--black);color:var(--white);font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:5px 12px;border-radius:5px;}
+.feat-art-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.feat-art:hover .feat-art-img img{transform:scale(1.04);}
+.art-badge{position:absolute;top:14px;left:14px;background:var(--black);color:var(--white);font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:5px 12px;border-radius:5px;}
 .feat-art-body{background:var(--white);padding:40px;display:flex;flex-direction:column;justify-content:center;}
 .art-tag{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--silver);font-weight:600;margin-bottom:9px;}
 .feat-art-body h2{font-family:"Playfair Display",serif;font-size:clamp(20px,2.5vw,32px);color:var(--black);font-weight:800;line-height:1.15;margin-bottom:11px;}
 .feat-art-body p{font-size:14px;line-height:1.75;color:var(--dark);font-weight:300;}
-.art-meta{display:flex;align-items:center;gap:16px;margin-top:18px;font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--silver);}
+.art-meta{display:flex;align-items:center;gap:16px;margin-top:18px;font-size:12px;color:var(--silver);}
 .art-read{color:var(--black);font-weight:700;}
 .blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px;}
-.blog-card{background:var(--white);border:1px solid var(--silver3);border-radius:12px;overflow:hidden;cursor:pointer;transition:box-shadow 0.25s,transform 0.25s;}
-.blog-card:hover{box-shadow:0 12px 40px rgba(0,0,0,0.1);transform:translateY(-4px);}
+.blog-card{background:var(--white);border:1px solid var(--silver3);border-radius:12px;overflow:hidden;transition:box-shadow .25s,transform .25s;}
+.blog-card:hover{box-shadow:0 12px 40px rgba(0,0,0,.1);transform:translateY(-4px);}
 .blog-img{height:175px;overflow:hidden;}
-.blog-img img{width:100%;height:100%;object-fit:cover;filter:saturate(0.82);transition:transform 0.5s,filter 0.4s;}
+.blog-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s;filter:saturate(.85);}
 .blog-card:hover .blog-img img{transform:scale(1.06);filter:saturate(1);}
 .blog-body{padding:20px;}
 .blog-tag{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--silver);font-weight:600;margin-bottom:7px;}
 .blog-card h3{font-family:"Playfair Display",serif;font-size:17px;font-weight:700;color:var(--black);margin-bottom:7px;line-height:1.22;}
 .blog-card p{font-size:13px;line-height:1.65;color:var(--dark);font-weight:300;}
 .blog-foot{margin-top:12px;display:flex;justify-content:space-between;align-items:center;}
-.blog-date{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--silver);}
+.blog-date{font-size:11px;color:var(--silver);}
 .blog-read{font-size:11px;font-weight:700;color:var(--black);}
-@media(max-width:768px){.feat-article{grid-template-columns:1fr;}.blog-grid{grid-template-columns:1fr 1fr;}}
-@media(max-width:480px){.blog-grid{grid-template-columns:1fr;}}
+/* CONTACT */
+.contact-layout{display:grid;grid-template-columns:1fr 1.55fr;gap:56px;margin-top:48px;align-items:start;}
+.info-card{background:var(--white);border:1px solid var(--silver3);padding:18px;display:flex;gap:13px;align-items:flex-start;margin-bottom:11px;border-radius:10px;transition:box-shadow .2s;}
+.info-card:hover{box-shadow:0 6px 24px rgba(0,0,0,.07);}
+.info-icon{width:42px;height:42px;background:var(--light);border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;}
+.info-lbl{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--silver);margin-bottom:3px;font-weight:600;}
+.info-val{font-size:15px;font-weight:600;color:var(--black);}
+.info-val a{color:var(--black);text-decoration:none;transition:color .18s;}
+.info-val a:hover{color:var(--accent);}
+.hours-box{background:var(--lighter);border:1px solid var(--silver3);padding:22px;border-radius:10px;margin-top:4px;}
+.hrs-title{font-family:"Playfair Display",serif;font-size:19px;font-weight:700;color:var(--black);margin-bottom:13px;}
+.hrs-row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--silver3);font-size:13px;}
+.hrs-row:last-child{border-bottom:none;}
+.hrs-day{color:var(--dark);}
+.hrs-time{color:var(--black);font-weight:600;}
+.form-wrap{background:var(--white);border:1px solid var(--silver3);padding:40px;border-radius:14px;}
+.form-wrap h2{font-family:"Playfair Display",serif;font-size:clamp(26px,3vw,38px);color:var(--black);font-weight:800;line-height:1.05;margin-bottom:26px;}
+.form-wrap h2 em{color:var(--accent);font-style:normal;}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-bottom:11px;}
+.fg{margin-bottom:11px;}
+.fg label{display:block;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--dark);margin-bottom:6px;font-weight:600;}
+.fg input,.fg textarea,.fg select{width:100%;background:var(--lighter);border:1.5px solid var(--silver3);color:var(--black);padding:11px 13px;font-family:"DM Sans",sans-serif;font-size:14px;outline:none;transition:border-color .2s;border-radius:8px;appearance:none;-webkit-appearance:none;}
+.fg input:focus,.fg textarea:focus,.fg select:focus{border-color:var(--black);outline:2px solid var(--focus);outline-offset:2px;}
+.fg textarea{height:105px;resize:none;}
+.f-submit{width:100%;background:var(--black);color:var(--white);border:none;padding:14px;font-family:"DM Sans",sans-serif;font-size:13px;font-weight:700;border-radius:8px;cursor:pointer;transition:background .18s;letter-spacing:.3px;}
+.f-submit:hover{background:var(--charcoal);}
+.f-submit:focus-visible{outline:3px solid var(--focus);outline-offset:3px;}
+.f-success{display:none;text-align:center;padding:40px 20px;}
+.map-wrap{height:380px;border:1px solid var(--silver3);overflow:hidden;border-radius:12px;margin-top:44px;}
+.map-wrap iframe{width:100%;height:100%;border:none;}
+/* LIGHTBOX */
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.95);z-index:9999;display:none;align-items:center;justify-content:center;}
+.lightbox.open{display:flex;}
+.lightbox img{max-width:92vw;max-height:90vh;object-fit:contain;border-radius:8px;}
+.lb-close{position:absolute;top:18px;right:22px;color:#fff;font-size:20px;cursor:pointer;width:42px;height:42px;background:rgba(255,255,255,.12);border-radius:50%;display:flex;align-items:center;justify-content:center;border:none;font-family:inherit;transition:background .2s;}
+.lb-close:hover,.lb-close:focus-visible{background:rgba(255,255,255,.24);outline:3px solid var(--focus);}
+.lb-cap{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.7);color:#fff;padding:7px 18px;border-radius:20px;font-size:13px;font-weight:600;white-space:nowrap;}
+/* CHAT */
+#chat-fab{position:fixed;bottom:28px;right:28px;width:58px;height:58px;background:var(--black);border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:9998;box-shadow:0 4px 20px rgba(0,0,0,.28);border:none;transition:transform .2s;}
+#chat-fab:hover,#chat-fab:focus-visible{transform:scale(1.08);outline:3px solid var(--focus);outline-offset:3px;}
+#chat-badge{position:absolute;top:-3px;right:-3px;background:#DC2626;color:#fff;width:20px;height:20px;border-radius:50%;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;border:2px solid #fff;}
+#chat-box{position:fixed;bottom:100px;right:28px;width:340px;background:#fff;border-radius:16px;box-shadow:0 12px 48px rgba(0,0,0,.18);z-index:9997;display:none;flex-direction:column;overflow:hidden;border:1px solid #e4e4e7;max-height:520px;}
+#chat-box.open{display:flex;}
+#chat-head{background:var(--black);padding:16px 18px;display:flex;align-items:center;justify-content:space-between;color:#fff;}
+#chat-msgs{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;min-height:200px;max-height:300px;}
+.cmsg{display:flex;flex-direction:column;}
+.cmsg.bot .cb{background:#f4f4f5;color:#111;border-radius:14px 14px 14px 4px;padding:11px 14px;font-size:13px;line-height:1.55;max-width:88%;}
+.cmsg.user{align-items:flex-end;}
+.cmsg.user .cb{background:#111;color:#fff;border-radius:14px 14px 4px 14px;padding:11px 14px;font-size:13px;line-height:1.55;max-width:88%;}
+.cqb{display:flex;flex-wrap:wrap;gap:7px;margin-top:4px;}
+.cq{background:#fff;border:1.5px solid #d4d4d8;color:#111;padding:7px 12px;font-size:12px;font-weight:600;border-radius:20px;cursor:pointer;font-family:inherit;transition:all .18s;}
+.cq:hover,.cq:focus-visible{background:#111;color:#fff;border-color:#111;}
+#chat-irow{display:flex;gap:8px;padding:12px 14px;border-top:1px solid #f4f4f5;background:#fafafa;}
+#chat-in{flex:1;border:1.5px solid #d4d4d8;border-radius:8px;padding:9px 12px;font-size:13px;outline:none;font-family:inherit;}
+#chat-in:focus{border-color:#111;outline:2px solid var(--focus);outline-offset:2px;}
+#chat-send{background:#111;color:#fff;border:none;width:38px;height:38px;border-radius:8px;cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center;}
+#chat-send:hover,#chat-send:focus-visible{background:#333;outline:3px solid var(--focus);outline-offset:2px;}
+/* FOOTER */
+footer{background:var(--black);border-top:1px solid rgba(255,255,255,.08);padding:64px 7% 36px;}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:56px;margin-bottom:44px;}
+.foot-brand{font-family:"Playfair Display",serif;font-size:20px;font-weight:700;color:var(--white);}
+.foot-brand span{color:var(--silver2);}
+.foot-desc{font-size:13px;color:var(--silver);margin-top:10px;line-height:1.7;max-width:260px;}
+.foot-h{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--silver);font-weight:600;margin-bottom:16px;}
+.foot-links{list-style:none;}
+.foot-links li{margin-bottom:9px;}
+.foot-links a{color:var(--silver3);text-decoration:none;font-size:14px;transition:color .18s;}
+.foot-links a:hover{color:var(--white);}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:22px;display:flex;justify-content:space-between;font-size:12px;color:var(--silver);flex-wrap:wrap;gap:8px;}
+/* RESPONSIVE - TABLET */
+@media(max-width:960px){
+  .svc-grid{grid-template-columns:1fr 1fr;}
+  .gal-grid{grid-template-columns:1fr 1fr;}
+  .cert-grid{grid-template-columns:1fr 1fr;}
+  .proc-grid{grid-template-columns:1fr 1fr;}
+  .story-grid{grid-template-columns:1fr;gap:36px;}
+  .story-img{height:320px;}
+  .feat-art{grid-template-columns:1fr;}
+  .blog-grid{grid-template-columns:1fr 1fr;}
+  .contact-layout{grid-template-columns:1fr;}
+  .frow{grid-template-columns:1fr;}
+  .ba-grid.g3{grid-template-columns:1fr 1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:36px;}
+  .ins-row{flex-direction:column;gap:24px;}
+}
+/* RESPONSIVE - MOBILE */
+@media(max-width:768px){
+  .nav-links,.nav-cta{display:none;}
+  .nav-toggle{display:flex;}
+  .section{padding:60px 5%;}
+  .cta-band{padding:60px 5%;flex-direction:column;align-items:flex-start;}
+  footer{padding:52px 5% 32px;}
+  .page-hero{padding:52px 5%;}
+  .shop-hero{height:300px;}
+  .shop-hero-cnt{padding:32px 5%;}
+  .val-grid{grid-template-columns:1fr;}
+  .feat-art-body{padding:28px;}
+  .form-wrap{padding:24px;}
+}
+@media(max-width:480px){
+  nav{padding:0 4%;}
+  .svc-grid{grid-template-columns:1fr;}
+  .gal-grid{grid-template-columns:1fr;}
+  .ba-grid.g2,.ba-grid.g3{grid-template-columns:1fr;}
+  .cert-grid{grid-template-columns:1fr;}
+  .proc-grid{grid-template-columns:1fr;}
+  .blog-grid{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;gap:28px;}
+  #chat-box{width:calc(100vw - 24px);right:12px;bottom:88px;}
+  #chat-fab{right:16px;bottom:16px;width:52px;height:52px;}
+  .section{padding:48px 4%;}
+  .cta-band{padding:48px 4%;}
+  footer{padding:44px 4% 28px;}
+}
 </style>
 </head>
-<body><nav>
-  <a class="nav-logo" href="index.html"><div class="logo-svg"><svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="22" cy="22" r="22" fill="#1C1C1C"/><path d="M9 28 L12 18 Q15 13 20 12 L24 12 Q29 13 32 18 L35 28" fill="#C0C0C0"/><rect x="7" y="27" width="30" height="7" rx="2" fill="#C0C0C0"/><circle cx="14" cy="35" r="4" fill="#1C1C1C" stroke="#C0C0C0" stroke-width="1.5"/><circle cx="30" cy="35" r="4" fill="#1C1C1C" stroke="#C0C0C0" stroke-width="1.5"/><rect x="17" y="14" width="10" height="8" rx="1" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1"/></svg></div><div><div class="logo-name"><span>Edward's</span> Collision</div><div class="logo-tag">Center &middot; Est. 2000</div></div></a>
-  <ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="about.html">About</a></li><li><a href="blog.html" class="active">Blog</a></li><li><a href="contact.html">Contact</a></li></ul>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<nav role="navigation" aria-label="Main navigation">
+  <a class="nav-logo" href="index.html" aria-label="Edward's Collision Center - Home">
+    <div class="logo-svg"><svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><circle cx="22" cy="22" r="22" fill="#1C1C1C"/><path d="M9 28 L12 18 Q15 13 20 12 L24 12 Q29 13 32 18 L35 28" fill="#C0C0C0"/><rect x="7" y="27" width="30" height="7" rx="2" fill="#C0C0C0"/><circle cx="14" cy="35" r="4" fill="#1C1C1C" stroke="#C0C0C0" stroke-width="1.5"/><circle cx="30" cy="35" r="4" fill="#1C1C1C" stroke="#C0C0C0" stroke-width="1.5"/><rect x="17" y="14" width="10" height="8" rx="1" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1"/></svg></div>
+    <div><div class="logo-name"><span>Edward's</span> Collision</div><div class="logo-tag">Center &middot; Est. 2000</div></div>
+  </a>
+  <ul class="nav-links" role="list"><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="about.html">About</a></li><li><a href="blog.html" class="active" aria-current="page">Blog</a></li><li><a href="contact.html">Contact</a></li></ul>
   <a class="nav-cta" href="contact.html">Free Estimate</a>
-  <button class="nav-toggle" id="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  <button class="nav-toggle" id="ntog" aria-label="Open menu" aria-expanded="false" aria-controls="ndraw"><span></span><span></span><span></span></button>
 </nav>
-<div class="nav-drawer" id="nav-drawer"><a href="index.html">Home</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="about.html">About</a><a href="blog.html" class="active">Blog</a><a href="contact.html">Contact</a><a href="contact.html" class="nav-drawer-cta">Free Estimate</a></div><div class="page-hero"><div class="page-hero-lbl">Tips & Insights</div><h1>Our <em>Blog</em></h1></div>
-<div class="section">
-  <div class="eyebrow">Latest Articles</div>
-  <div class="sec-title">Auto Body <em>Insights</em></div>
-  <div class="feat-article reveal">
-    <div class="feat-art-img"><img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=900&q=80&fit=crop" alt="car accident advice"><div class="feat-art-badge">Featured</div></div>
-    <div class="feat-art-body"><div class="art-tag">Safety &amp; Tips</div><h2>What To Do Immediately After a Car Accident</h2><p>The moments after a collision are stressful. Here is a step-by-step guide on staying safe, documenting the scene, and starting your insurance claim the right way.</p><div class="art-meta"><span>March 10, 2025</span><span class="art-read">Read More &#8594;</span></div></div>
+<nav class="nav-drawer" id="ndraw" aria-label="Mobile navigation" aria-hidden="true">
+  <a href="index.html">Home</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="about.html">About</a><a href="blog.html" class="active" aria-current="page">Blog</a><a href="contact.html">Contact</a>
+  <a href="contact.html" class="drawer-cta">Free Estimate</a>
+</nav>
+<main id="main-content">
+
+<div class="page-hero" role="banner">
+  <div class="ph-eye" aria-hidden="true">Tips &amp; Insights</div>
+  <h1>Our <em>Blog</em></h1>
+</div>
+<section class="section" aria-label="Blog articles">
+  <div class="eyebrow" aria-hidden="true">Latest Articles</div>
+  <h2 class="sec-title">Auto Body <em>Insights</em></h2>
+  <div class="feat-art">
+    <div class="feat-art-img">
+      <img src="work2-during.jpg" alt="Edward's Collision Center technician working on vehicle repair - auto body tips" loading="lazy">
+      <span class="art-badge">Featured</span>
+    </div>
+    <div class="feat-art-body">
+      <div class="art-tag">Safety &amp; Tips</div>
+      <h2>What To Do Immediately After a Car Accident</h2>
+      <p>The moments after a collision are stressful. Here is a step-by-step guide on staying safe, documenting the scene, and starting your insurance claim the right way to ensure you get the coverage you deserve.</p>
+      <div class="art-meta"><span>March 10, 2025</span><span class="art-read">Read More &#8594;</span></div>
+    </div>
   </div>
   <div class="blog-grid">
-    <div class="blog-card reveal"><div class="blog-img"><img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=700&q=80&fit=crop" alt="paint matching"></div><div class="blog-body"><div class="blog-tag">Paint &amp; Finish</div><h3>How Modern Paint Matching Technology Works</h3><p>Spectrophotometers and waterborne systems ensure your repair is invisible.</p><div class="blog-foot"><span class="blog-date">Feb 22, 2025</span><span class="blog-read">Read &#8594;</span></div></div></div>
-    <div class="blog-card reveal d1"><div class="blog-img"><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=700&q=80&fit=crop" alt="insurance claim"></div><div class="blog-body"><div class="blog-tag">Insurance</div><h3>Understanding Your Collision Insurance Claim</h3><p>Deductibles, diminished value, total loss &#8212; explained in plain English.</p><div class="blog-foot"><span class="blog-date">Jan 15, 2025</span><span class="blog-read">Read &#8594;</span></div></div></div>
-    <div class="blog-card reveal d2"><div class="blog-img"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=80&fit=crop" alt="paintless dent repair"></div><div class="blog-body"><div class="blog-tag">PDR</div><h3>Is Paintless Dent Repair Right for My Car?</h3><p>PDR is fast and preserves your original paint &#8212; learn which damage qualifies.</p><div class="blog-foot"><span class="blog-date">Dec 5, 2024</span><span class="blog-read">Read &#8594;</span></div></div></div>
-    <div class="blog-card reveal"><div class="blog-img"><img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=700&q=80&fit=crop" alt="frame damage"></div><div class="blog-body"><div class="blog-tag">Safety</div><h3>Why Frame Damage Is More Serious Than You Think</h3><p>A bent frame affects handling, safety, and resale value. Learn why it matters.</p><div class="blog-foot"><span class="blog-date">Nov 18, 2024</span><span class="blog-read">Read &#8594;</span></div></div></div>
-    <div class="blog-card reveal d1"><div class="blog-img"><img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=700&q=80&fit=crop" alt="paint protection"></div><div class="blog-body"><div class="blog-tag">Maintenance</div><h3>5 Ways to Protect Your Paint Year-Round</h3><p>Sun, bird droppings, and road salt &#8212; habits that keep your finish fresh for years.</p><div class="blog-foot"><span class="blog-date">Oct 30, 2024</span><span class="blog-read">Read &#8594;</span></div></div></div>
-    <div class="blog-card reveal d2"><div class="blog-img"><img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=700&q=80&fit=crop" alt="used car inspection"></div><div class="blog-body"><div class="blog-tag">Buying Guide</div><h3>How to Check a Used Car for Prior Accident Damage</h3><p>Spot prior repairs even when they look perfect from the outside.</p><div class="blog-foot"><span class="blog-date">Sep 12, 2024</span><span class="blog-read">Read &#8594;</span></div></div></div>
-  </div>
-</div>
-<div class="cta-band">
-  <div><div class="cta-title">Have a Question?</div><div class="cta-sub">Our team is happy to help &#8212; call or email anytime.</div></div>
-  <div class="cta-btns"><a class="btn-white" href="tel:3108974317">(310) 897-4317</a><a class="btn-woutline" href="contact.html">Contact Us</a></div>
-</div><footer>
-<div class="footer-grid">
-  <div>
-    <div class="footer-brand"><span>Edward's</span> Collision Center</div>
-    <p class="footer-desc">Expert collision repair and auto body work. Serving Inglewood, Hawthorne, Gardena, and the South Bay since 2000.</p>
-    <div style="margin-top:20px"><a class="nav-cta" href="contact.html">Free Estimate</a></div>
-  </div>
-  <div>
-    <div class="footer-h">Pages</div>
-    <ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="about.html">About</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li></ul>
-  </div>
-  <div>
-    <div class="footer-h">Contact</div>
-    <ul class="footer-links">
-      <li><a href="tel:3108974317">(310) 897-4317</a></li>
-      <li><a href="mailto:edwardscollision@yahoo.com">edwardscollision@yahoo.com</a></li>
-      <li style="color:var(--silver);font-size:14px;margin-top:4px">13907 Crenshaw Blvd</li>
-      <li style="color:var(--silver);font-size:14px">Hawthorne, CA 90250</li>
-      <li style="color:var(--silver);font-size:14px;margin-top:8px">Mon&#8211;Fri: 8AM&#8211;6PM</li>
-      <li style="color:var(--silver);font-size:14px">Sat: 9AM&#8211;3PM</li>
-    </ul>
-  </div>
-</div>
-<div class="footer-bottom"><div>&copy; 2025 Edward's Collision Center. All rights reserved.</div><div>Hawthorne, CA &middot; (310) 897-4317</div></div>
-</footer>
-<!-- CHAT BOX -->
-<div id="chat-btn" onclick="toggleChat()" title="Chat with us">
-  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" fill="white"/></svg>
-  <div id="chat-notif">1</div>
-</div>
-<div id="chat-box">
-  <div id="chat-header">
-    <div style="display:flex;align-items:center;gap:10px;">
-      <div style="width:36px;height:36px;background:rgba(255,255,255,0.15);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;">&#128295;</div>
-      <div>
-        <div style="font-weight:700;font-size:14px;">Edward's Collision</div>
-        <div style="font-size:11px;opacity:0.75;display:flex;align-items:center;gap:5px;"><span style="width:7px;height:7px;background:#4ade80;border-radius:50%;display:inline-block;"></span>We're online</div>
+    <article class="blog-card">
+      <div class="blog-img"><img src="work1-after1.jpg" alt="Vehicle with perfectly matched paint after professional refinishing" loading="lazy"></div>
+      <div class="blog-body">
+        <div class="blog-tag">Paint &amp; Finish</div>
+        <h3>How Modern Paint Matching Technology Works</h3>
+        <p>Spectrophotometers and waterborne systems ensure your repair is completely invisible.</p>
+        <div class="blog-foot"><span class="blog-date">Feb 22, 2025</span><span class="blog-read">Read &#8594;</span></div>
       </div>
-    </div>
-    <button onclick="toggleChat()" style="background:none;border:none;color:white;font-size:20px;cursor:pointer;padding:0;line-height:1;">&#10005;</button>
+    </article>
+    <article class="blog-card">
+      <div class="blog-img"><img src="work1-after2.jpg" alt="Restored vehicle after insurance-covered collision repair" loading="lazy"></div>
+      <div class="blog-body">
+        <div class="blog-tag">Insurance</div>
+        <h3>Understanding Your Collision Insurance Claim</h3>
+        <p>Deductibles, diminished value, total loss &mdash; explained in plain English so you know your rights.</p>
+        <div class="blog-foot"><span class="blog-date">Jan 15, 2025</span><span class="blog-read">Read &#8594;</span></div>
+      </div>
+    </article>
+    <article class="blog-card">
+      <div class="blog-img"><img src="work3-after.jpg" alt="MINI Cooper after paintless dent repair and front restoration" loading="lazy"></div>
+      <div class="blog-body">
+        <div class="blog-tag">PDR</div>
+        <h3>Is Paintless Dent Repair Right for My Car?</h3>
+        <p>PDR is fast and preserves your original paint &mdash; learn which damage types qualify.</p>
+        <div class="blog-foot"><span class="blog-date">Dec 5, 2024</span><span class="blog-read">Read &#8594;</span></div>
+      </div>
+    </article>
+    <article class="blog-card">
+      <div class="blog-img"><img src="work1-before.jpg" alt="Vehicle with frame damage after collision showing severity" loading="lazy"></div>
+      <div class="blog-body">
+        <div class="blog-tag">Safety</div>
+        <h3>Why Frame Damage Is More Serious Than It Looks</h3>
+        <p>A bent frame affects handling, crash safety, and resale value. Proper repair is not optional.</p>
+        <div class="blog-foot"><span class="blog-date">Nov 18, 2024</span><span class="blog-read">Read &#8594;</span></div>
+      </div>
+    </article>
+    <article class="blog-card">
+      <div class="blog-img"><img src="work3-before.jpg" alt="Vehicle showing paint damage from road conditions and UV exposure" loading="lazy"></div>
+      <div class="blog-body">
+        <div class="blog-tag">Maintenance</div>
+        <h3>5 Ways to Protect Your Paint Year-Round</h3>
+        <p>Sun, bird droppings, road salt &mdash; these habits will keep your finish looking fresh for years.</p>
+        <div class="blog-foot"><span class="blog-date">Oct 30, 2024</span><span class="blog-read">Read &#8594;</span></div>
+      </div>
+    </article>
+    <article class="blog-card">
+      <div class="blog-img"><img src="work2-before.jpg" alt="Vehicle inspection to check for prior accident damage" loading="lazy"></div>
+      <div class="blog-body">
+        <div class="blog-tag">Buying Guide</div>
+        <h3>How to Check a Used Car for Prior Accident Damage</h3>
+        <p>Spot prior repairs even when they look perfect from the outside.</p>
+        <div class="blog-foot"><span class="blog-date">Sep 12, 2024</span><span class="blog-read">Read &#8594;</span></div>
+      </div>
+    </article>
   </div>
-  <div id="chat-messages">
-    <div class="chat-msg bot">
-      <div class="chat-bubble">Hi! &#128075; Welcome to Edward's Collision Center. How can we help you today?</div>
+</section>
+<div class="cta-band" role="complementary">
+  <div><div class="cta-title">Have a Question?</div><div class="cta-sub">Our team is happy to help &mdash; call or email anytime.</div></div>
+  <div class="cta-btns"><a class="btn-white" href="tel:3108974317" aria-label="Call 310 897 4317">(310) 897-4317</a><a class="btn-wout" href="contact.html">Contact Us</a></div>
+</div>
+</main>
+<footer role="contentinfo">
+  <div class="foot-grid">
+    <div>
+      <div class="foot-brand"><span>Edward's</span> Collision Center</div>
+      <p class="foot-desc">Expert collision repair and auto body work in Hawthorne, CA. Serving the South Bay since 2000.</p>
+      <div style="margin-top:20px"><a class="nav-cta" href="contact.html">Free Estimate</a></div>
     </div>
-    <div class="chat-quick-btns">
-      <button class="quick-btn" onclick="quickReply('I need a free estimate')">Get a Free Estimate</button>
-      <button class="quick-btn" onclick="quickReply('What are your hours?')">Business Hours</button>
-      <button class="quick-btn" onclick="quickReply('Do you work with insurance?')">Insurance Info</button>
+    <div>
+      <div class="foot-h">Pages</div>
+      <ul class="foot-links">
+        <li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li><li><a href="about.html">About</a></li>
+        <li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="foot-h">Contact</div>
+      <ul class="foot-links">
+        <li><a href="tel:3108974317" aria-label="Call 3 1 0 8 9 7 4 3 1 7">(310) 897-4317</a></li>
+        <li><a href="mailto:edwardscollision@yahoo.com">edwardscollision@yahoo.com</a></li>
+        <li style="color:var(--silver);font-size:14px;margin-top:4px">13907 Crenshaw Blvd</li>
+        <li style="color:var(--silver);font-size:14px">Hawthorne, CA 90250</li>
+        <li style="color:var(--silver);font-size:14px;margin-top:8px">Mon&ndash;Fri: 8AM&ndash;6PM</li>
+        <li style="color:var(--silver);font-size:14px">Sat: 9AM&ndash;3PM</li>
+      </ul>
     </div>
   </div>
-  <div id="chat-input-row">
-    <input id="chat-input" type="text" placeholder="Type a message..." onkeydown="if(event.key==='Enter')sendMsg()">
-    <button id="chat-send" onclick="sendMsg()">&#10148;</button>
+  <div class="foot-bottom">
+    <div>&copy; 2025 Edward's Collision Center. All rights reserved.</div>
+    <div>13907 Crenshaw Blvd, Hawthorne CA 90250</div>
+  </div>
+</footer>
+<button id="chat-fab" aria-label="Open live chat" onclick="chatToggle()">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" fill="white"/></svg>
+  <div id="chat-badge" aria-hidden="true">1</div>
+</button>
+<div id="chat-box" role="dialog" aria-modal="false" aria-label="Chat with us" aria-hidden="true">
+  <div id="chat-head">
+    <div style="display:flex;align-items:center;gap:10px">
+      <div style="width:36px;height:36px;background:rgba(255,255,255,.15);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px" aria-hidden="true">&#128295;</div>
+      <div><div style="font-weight:700;font-size:14px">Edward's Collision</div><div style="font-size:11px;opacity:.75;display:flex;align-items:center;gap:5px"><span style="width:7px;height:7px;background:#4ade80;border-radius:50%;display:inline-block" aria-hidden="true"></span>We're online</div></div>
+    </div>
+    <button onclick="chatToggle()" style="background:none;border:none;color:#fff;font-size:20px;cursor:pointer;padding:4px;border-radius:4px" aria-label="Close chat">&#10005;</button>
+  </div>
+  <div id="chat-msgs" role="log" aria-live="polite" aria-label="Chat messages">
+    <div class="cmsg bot"><div class="cb">Hi! &#128075; Welcome to Edward's Collision. How can we help you today?</div></div>
+    <div class="cqb" role="group" aria-label="Quick reply options">
+      <button class="cq" onclick="cqr('I need a free estimate')">Free Estimate</button>
+      <button class="cq" onclick="cqr('What are your hours?')">Hours</button>
+      <button class="cq" onclick="cqr('Do you work with insurance?')">Insurance</button>
+    </div>
+  </div>
+  <div id="chat-irow">
+    <label for="chat-in" class="sr-only">Your message</label>
+    <input id="chat-in" type="text" placeholder="Type a message..." onkeydown="if(event.key==='Enter')cSend()" aria-label="Your message">
+    <button id="chat-send" onclick="cSend()" aria-label="Send message">&#10148;</button>
   </div>
 </div>
-<style>
-#chat-btn{position:fixed;bottom:28px;right:28px;width:58px;height:58px;background:#111;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:9998;box-shadow:0 4px 20px rgba(0,0,0,0.25);transition:transform 0.2s,box-shadow 0.2s;}
-#chat-btn:hover{transform:scale(1.08);box-shadow:0 6px 28px rgba(0,0,0,0.3);}
-#chat-notif{position:absolute;top:-4px;right:-4px;background:#DC2626;color:#fff;width:20px;height:20px;border-radius:50%;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;border:2px solid #fff;}
-#chat-box{position:fixed;bottom:100px;right:28px;width:340px;background:#fff;border-radius:16px;box-shadow:0 12px 48px rgba(0,0,0,0.18);z-index:9997;display:none;flex-direction:column;overflow:hidden;border:1px solid #e4e4e7;max-height:520px;}
-#chat-box.open{display:flex;}
-#chat-header{background:#111;padding:16px 18px;display:flex;align-items:center;justify-content:space-between;color:#fff;}
-#chat-messages{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;min-height:200px;max-height:300px;}
-.chat-msg{display:flex;flex-direction:column;}
-.chat-msg.bot .chat-bubble{background:#f4f4f5;color:#111;border-radius:14px 14px 14px 4px;padding:11px 14px;font-size:13px;line-height:1.55;max-width:88%;}
-.chat-msg.user{align-items:flex-end;}
-.chat-msg.user .chat-bubble{background:#111;color:#fff;border-radius:14px 14px 4px 14px;padding:11px 14px;font-size:13px;line-height:1.55;max-width:88%;}
-.chat-quick-btns{display:flex;flex-wrap:wrap;gap:7px;margin-top:4px;}
-.quick-btn{background:#fff;border:1.5px solid #d4d4d8;color:#111;padding:7px 12px;font-size:12px;font-weight:600;border-radius:20px;cursor:pointer;transition:all 0.18s;font-family:inherit;}
-.quick-btn:hover{background:#111;color:#fff;border-color:#111;}
-#chat-input-row{display:flex;gap:8px;padding:12px 14px;border-top:1px solid #f4f4f5;background:#fafafa;}
-#chat-input{flex:1;border:1.5px solid #d4d4d8;border-radius:8px;padding:9px 12px;font-size:13px;outline:none;font-family:inherit;transition:border-color 0.18s;}
-#chat-input:focus{border-color:#111;}
-#chat-send{background:#111;color:#fff;border:none;width:38px;height:38px;border-radius:8px;cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:background 0.18s;}
-#chat-send:hover{background:#333;}
-@media(max-width:400px){#chat-box{width:calc(100vw - 32px);right:16px;bottom:90px;}#chat-btn{right:16px;bottom:16px;}}
-</style>
 <script>
-var chatOpen = false;
-function toggleChat(){
-  chatOpen = !chatOpen;
-  document.getElementById("chat-box").classList.toggle("open", chatOpen);
-  document.getElementById("chat-notif").style.display = chatOpen ? "none" : "flex";
-}
-var botReplies = {
-  "i need a free estimate": "Great! You can fill out our form at <a href='contact.html' style='color:#111;font-weight:700'>our contact page</a> or call us directly at <a href='tel:3108974317' style='color:#111;font-weight:700'>(310) 897-4317</a>. We'll get back to you within 1 business day!",
-  "what are your hours?": "We're open <strong>Monday–Friday 8AM–6PM</strong> and <strong>Saturday 9AM–3PM</strong>. Closed Sundays. Feel free to stop by at 13907 Crenshaw Blvd, Hawthorne, CA!",
-  "do you work with insurance?": "Yes! We work with <strong>all major insurance companies</strong> including State Farm, Geico, Allstate, Progressive, Farmers, and AAA. We handle all the paperwork for you.",
-};
-function quickReply(msg){
-  addMsg(msg, "user");
-  document.querySelector(".chat-quick-btns") && document.querySelector(".chat-quick-btns").remove();
-  var key = msg.toLowerCase();
-  setTimeout(function(){
-    var reply = botReplies[key] || "Thanks for reaching out! Please call us at <a href='tel:3108974317' style='color:#111;font-weight:700'>(310) 897-4317</a> or email <a href='mailto:edwardscollision@yahoo.com' style='color:#111;font-weight:700'>edwardscollision@yahoo.com</a> for more info.";
-    addMsg(reply, "bot");
-  }, 600);
-}
-function sendMsg(){
-  var input = document.getElementById("chat-input");
-  var msg = input.value.trim();
-  if(!msg) return;
-  addMsg(msg, "user");
-  input.value = "";
-  var key = msg.toLowerCase();
-  var reply = null;
-  Object.keys(botReplies).forEach(function(k){ if(key.includes(k.split(" ")[0])) reply = botReplies[k]; });
-  setTimeout(function(){
-    addMsg(reply || "Thanks for your message! For immediate help, call us at <a href='tel:3108974317' style='color:#111;font-weight:700'>(310) 897-4317</a> or email <a href='mailto:edwardscollision@yahoo.com' style='color:#111;font-weight:700'>edwardscollision@yahoo.com</a>.", "bot");
-  }, 700);
-}
-function addMsg(text, who){
-  var msgs = document.getElementById("chat-messages");
-  var div = document.createElement("div");
-  div.className = "chat-msg " + who;
-  var bubble = document.createElement("div");
-  bubble.className = "chat-bubble";
-  bubble.innerHTML = text;
-  div.appendChild(bubble);
-  msgs.appendChild(div);
-  msgs.scrollTop = msgs.scrollHeight;
-}
-</script>
-<script>
-(function(){function check(){document.querySelectorAll(".reveal").forEach(function(el){if(el.getBoundingClientRect().top<window.innerHeight-40)el.classList.add("visible");});}
-window.addEventListener("scroll",check);setTimeout(check,120);})();
-// Hamburger
-document.getElementById("nav-toggle").addEventListener("click",function(){
-  this.classList.toggle("open");
-  document.getElementById("nav-drawer").classList.toggle("open");
-});
+var cOpen=false;
+var cR={"i need a free estimate":"Great! Visit our <a href='contact.html' style='color:#111;font-weight:700'>contact page</a> or call <a href='tel:3108974317' style='color:#111;font-weight:700'>(310) 897-4317</a>. We respond within 1 business day!","what are your hours?":"<strong>Mon&ndash;Fri 8AM&ndash;6PM</strong> and <strong>Sat 9AM&ndash;3PM</strong>. We are at 13907 Crenshaw Blvd, Hawthorne, CA.","do you work with insurance?":"Yes! We work with <strong>all major insurers</strong> &mdash; State Farm, Geico, Allstate, Progressive, Farmers, AAA and more. We handle all paperwork!"};
+function chatToggle(){cOpen=!cOpen;var b=document.getElementById("chat-box");b.classList.toggle("open",cOpen);b.setAttribute("aria-hidden",String(!cOpen));document.getElementById("chat-badge").style.display=cOpen?"none":"flex";if(cOpen)setTimeout(function(){document.getElementById("chat-in").focus();},120);}
+function cqr(msg){cAdd(msg,"user");var qb=document.querySelector(".cqb");if(qb)qb.remove();setTimeout(function(){cAdd(cR[msg.toLowerCase()]||"Thanks! Call us at <a href='tel:3108974317' style='color:#111;font-weight:700'>(310) 897-4317</a>.","bot");},600);}
+function cSend(){var i=document.getElementById("chat-in"),m=i.value.trim();if(!m)return;cAdd(m,"user");i.value="";var k=m.toLowerCase(),r=null;Object.keys(cR).forEach(function(x){if(k.includes(x.split(" ")[0]))r=cR[x];});setTimeout(function(){cAdd(r||"Thanks! For immediate help call <a href='tel:3108974317' style='color:#111;font-weight:700'>(310) 897-4317</a>.","bot");},700);}
+function cAdd(t,w){var msgs=document.getElementById("chat-msgs"),d=document.createElement("div"),b=document.createElement("div");d.className="cmsg "+w;b.className="cb";b.innerHTML=t;d.appendChild(b);msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;}
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&cOpen)chatToggle();});
+(function(){var t=document.getElementById("ntog"),d=document.getElementById("ndraw");if(t&&d){t.addEventListener("click",function(){var o=d.classList.toggle("open");t.classList.toggle("open");t.setAttribute("aria-expanded",String(o));d.setAttribute("aria-hidden",String(!o));});}})();
 </script>
 </body>
 </html>
